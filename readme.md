@@ -147,13 +147,5 @@ Due to class imbalance:
 
 ---
 
-## 🔮 Future Improvements
-- Try deep learning approaches (Autoencoders)
-- Use anomaly-specific models (Isolation Forest)
-- Deploy model using API (Flask/FastAPI)
-- Real-time anomaly detection system
-
----
-
 ## 👨‍💻 Author
 **Krushna Yeole**
